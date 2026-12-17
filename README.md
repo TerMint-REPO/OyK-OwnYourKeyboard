@@ -1,2 +1,2 @@
 # OyK - Own your Keyboard
-A Fully Customizable Terminal Editor that has the simplicity of Nano, BUT has the usability of Vim, basically instead of having too many commands, shortcuts, everything IS YOURS (literally), also instead of multiple modes like Vim, you can only switch modes ONLY when holding like CTRL, ones you release, your back in
+OyK — Own Your Keyboard is a fully customizable terminal editor that combines Nano’s simplicity with Vim’s usability. Instead of numerous commands and modes, you configure your own shortcuts and enter temporary control modes by holding keys such as Ctrl; release the key to return to normal mode.
